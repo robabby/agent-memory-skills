@@ -1,6 +1,10 @@
 # Agent Memory Skills
 
-Save why you made a project decision, find the original note in a new session, and hand off the work to another agent or teammate. Notes are plain Markdown you can open in an editor or Obsidian.
+I think most AI systems now manage their own memory well enough for everyday work.
+
+If you prefer a manual memory system or want to build a more linear workflow across agent sessions, these skills are a starting point.
+
+Save what you decided and why in a dated Markdown note. In a later session, find the original note and hand off the next step to another agent or teammate. You can read and edit the notes in any text editor or Obsidian.
 
 ## Get started in Codex
 
